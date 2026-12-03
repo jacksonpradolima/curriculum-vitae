@@ -384,6 +384,23 @@ cv:
             tooling, and property-based tests for algorithmic invariants.
           - An experimental CuPy backend accelerates singleton support counting; non-singleton candidates use the
             Rust or Python backend.
+      - name: "[Zulip / zulipmcp — Open-Source Contribution](https://github.com/zulip/zulipmcp)"
+        date: "Nov-Dec 2026"
+        highlights:
+          - Contributed a Python compatibility fix resolving inbound message rejection in the Hermes Agent
+            integration; extended regression tests for direct messages and channel/topic events while preserving
+            message routing.
+          - "Accepted upstream ([PR #9](https://github.com/windborne/zulipmcp/pull/9)) and incorporated into the
+            [Zulip repository](https://github.com/zulip/zulipmcp/commit/153cd47e88607f8177a960caa8f3f85329824545)."
+      - name: "[Ariadne Codegen — Open-Source Contribution](https://github.com/mirumee/ariadne-codegen)"
+        date: "Sep-Oct 2025"
+        highlights:
+          - Implemented the include_typename configuration option across the GraphQL client-generation pipeline,
+            allowing users to disable automatic __typename insertion and related Pydantic union discriminators
+            for compatibility with APIs that reject the field.
+          - "Preserved existing default behavior and added 11 automated tests covering configuration, settings,
+            and generated result types; accepted and merged in
+            [PR #379](https://github.com/mirumee/ariadne-codegen/pull/379)."
     Research Groups & Projects:
       - name: Software Engineering Research Group (GRES), UFPR
         date: 2015-present
